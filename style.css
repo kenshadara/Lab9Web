@@ -1,0 +1,117 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    color: #263238;
+}
+
+.container {
+    max-width: 960px;
+    margin: 30px auto;
+    background: #fff;
+    padding: 24px;
+}
+
+header, footer {
+    padding: 16px;
+    background: #eaf2f8;
+}
+
+nav {
+    display: flex;
+    gap: 16px;
+    padding: 14px 0;
+}
+
+nav a {
+    color: #145a86;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    min-height: 220px;
+    padding: 16px 0;
+}
+
+.content {
+    padding: 16px 0;
+}
+
+input {
+    padding: 8px;
+    margin-top: 5px;
+    width: 100%;
+    max-width: 350px;
+}
+
+button {
+    padding: 10px 18px;
+    background: #145a86;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0d3d5c;
+}
+
+footer {
+    text-align: center;
+    font-size: 14px;
+}
+
+
+
+/* Pengaturan dasar semua tombol */
+.btn {
+    display: inline-block;
+    padding: 9px 16px;
+    border-radius: 7px;
+    text-decoration: none !important;
+    font-size: 14px;
+    font-weight: bold;
+    color: white !important;
+    border: none;
+    cursor: pointer;
+    margin: 3px;
+    transition: 0.3s;
+}
+
+/* Tombol Tambah Barang */
+.btn-tambah {
+    background-color: #1976d2 !important;
+    padding: 11px 20px;
+    font-size: 15px;
+}
+
+.btn-tambah:hover {
+    background-color: #0d47a1 !important;
+}
+
+/* Tombol Edit */
+.btn-edit {
+    background-color: #2196f3 !important;
+}
+
+.btn-edit:hover {
+    background-color: #0d47a1 !important;
+}
+
+/* Tombol Hapus */
+.btn-hapus {
+    background-color: #e53935 !important;
+}
+
+.btn-hapus:hover {
+    background-color: #b71c1c !important;
+}
